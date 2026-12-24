@@ -1,0 +1,24 @@
+# Python environments and generated files
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Generated evaluation results
+/results/
+
+# Company-provided kit: keep locally, exclude from Git
+/snapshots/
+/snapshots_zip/
+/harness/
+/eval/
+/starter/
+/Knowledge-Hackathon-Assignment.pdf
+/hackathon-knowledge-kit-participant.zip
